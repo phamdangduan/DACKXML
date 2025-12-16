@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Cars>
+  <Car>
+    <CarID>1</CarID>
+    <LicensePlate>51A-12345</LicensePlate>
+    <CarName>Vios 1.5E</CarName>
+    <Brand>Toyota</Brand>
+    <Type>Sedan</Type>
+    <PricePerDay>800000</PricePerDay>
+    <Status>Có sẵn</Status>
+  </Car>
+  <Car>
+    <CarID>2</CarID>
+    <LicensePlate>51F-67890</LicensePlate>
+    <CarName>City 1.5</CarName>
+    <Brand>Honda</Brand>
+    <Type>Sedan</Type>
+    <PricePerDay>900000</PricePerDay>
+    <Status>Có sẵn</Status>
+  </Car>
+  <Car>
+    <CarID>6</CarID>
+    <LicensePlate>76F-67890</LicensePlate>
+    <CarName>City 2.5</CarName>
+    <Brand>Honda</Brand>
+    <Type>Sedan</Type>
+    <PricePerDay>1000000</PricePerDay>
+    <Status>Có sẵn</Status>
+  </Car>
+  <Car>
+    <CarID>7</CarID>
+    <LicensePlate>92A-123564</LicensePlate>
+    <CarName>Glc 300</CarName>
+    <Brand>Mec</Brand>
+    <Type>Sedan</Type>
+    <PricePerDay>1000000</PricePerDay>
+    <Status>Có sẵn</Status>
+  </Car>
+</Cars>

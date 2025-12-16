@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Payments>
+  <Payment>
+    <PaymentID>1</PaymentID>
+    <ContractID>1</ContractID>
+    <Amount>1600000</Amount>
+    <PaymentDate>2025-11-18T10:00:00</PaymentDate>
+    <Method>Tiền mặt</Method>
+    <Note>Thanh toán đủ</Note>
+  </Payment>
+  <Payment>
+    <PaymentID>2</PaymentID>
+    <ContractID>2</ContractID>
+    <Amount>1400000</Amount>
+    <PaymentDate>2025-12-06T00:28:02.8212321+07:00</PaymentDate>
+    <Method>Tiền mặt</Method>
+    <Note>Thiếu 4 xị</Note>
+  </Payment>
+  <Payment>
+    <PaymentID>3</PaymentID>
+    <ContractID>3</ContractID>
+    <Amount>1800000</Amount>
+    <PaymentDate>2025-12-15T17:18:54.3076465+07:00</PaymentDate>
+    <Method>Tiền mặt</Method>
+    <Note>Thanh toán đủ</Note>
+  </Payment>
+  <Payment>
+    <PaymentID>4</PaymentID>
+    <ContractID>4</ContractID>
+    <Amount>3600000</Amount>
+    <PaymentDate>2025-12-15T17:22:38.7452767+07:00</PaymentDate>
+    <Method>Tiền mặt</Method>
+    <Note></Note>
+  </Payment>
+  <Payment>
+    <PaymentID>5</PaymentID>
+    <ContractID>5</ContractID>
+    <Amount>2000000</Amount>
+    <PaymentDate>2025-12-18T10:45:15</PaymentDate>
+    <Method>Tiền mặt</Method>
+    <Note></Note>
+  </Payment>
+  <Payment>
+    <PaymentID>6</PaymentID>
+    <ContractID>6</ContractID>
+    <Amount>500</Amount>
+    <PaymentDate>2025-12-16T15:08:31.7942101+07:00</PaymentDate>
+    <Method>Chuyển khoản</Method>
+    <Note></Note>
+  </Payment>
+</Payments>

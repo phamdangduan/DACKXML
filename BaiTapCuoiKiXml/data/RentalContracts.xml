@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RentalContracts>
+  <RentalContract>
+    <ContractID>1</ContractID>
+    <CustomerID>1</CustomerID>
+    <CarID>1</CarID>
+    <RentDate>2025-12-06T00:10:26.1986621+07:00</RentDate>
+    <ReturnDate>2025-12-07T00:10:26.1986621+07:00</ReturnDate>
+    <ActualReturnDate>2025-12-07T00:11:23</ActualReturnDate>
+    <TotalPrice>800000</TotalPrice>
+  </RentalContract>
+  <RentalContract>
+    <ContractID>2</ContractID>
+    <CustomerID>1</CustomerID>
+    <CarID>2</CarID>
+    <RentDate>2025-12-07T00:10:52</RentDate>
+    <ReturnDate>2025-12-09T00:10:52</ReturnDate>
+    <ActualReturnDate>2025-12-10T00:11:23</ActualReturnDate>
+    <TotalPrice>1800000</TotalPrice>
+  </RentalContract>
+  <RentalContract>
+    <ContractID>4</ContractID>
+    <CustomerID>4</CustomerID>
+    <CarID>3</CarID>
+    <RentDate>2025-12-15T17:22:04</RentDate>
+    <ReturnDate>2025-12-17T17:22:04</ReturnDate>
+    <ActualReturnDate>2025-12-17T17:23:39</ActualReturnDate>
+    <TotalPrice>3600000</TotalPrice>
+  </RentalContract>
+  <RentalContract>
+    <ContractID>5</ContractID>
+    <CustomerID>6</CustomerID>
+    <CarID>7</CarID>
+    <RentDate>2025-12-16T10:44:49.9214821+07:00</RentDate>
+    <ReturnDate>2025-12-18T10:44:49</ReturnDate>
+    <ActualReturnDate>2025-12-18T10:46:12</ActualReturnDate>
+    <TotalPrice>2000000</TotalPrice>
+  </RentalContract>
+  <RentalContract>
+    <ContractID>6</ContractID>
+    <CustomerID>2</CustomerID>
+    <CarID>7</CarID>
+    <RentDate>2025-12-16T15:05:30.9874336+07:00</RentDate>
+    <ReturnDate>2025-12-17T15:05:30.9874336+07:00</ReturnDate>
+    <TotalPrice>1000000</TotalPrice>
+  </RentalContract>
+</RentalContracts>

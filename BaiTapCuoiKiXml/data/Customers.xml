@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Customers>
+  <Customer>
+    <CustomerID>1</CustomerID>
+    <FullName>Nguyễn Văn A</FullName>
+    <Phone>0901112233</Phone>
+    <Email>vana@example.com</Email>
+    <Address>Quận 1, TP.HCM</Address>
+    <CitizenID>0123456789</CitizenID>
+  </Customer>
+  <Customer>
+    <CustomerID>2</CustomerID>
+    <FullName>Trần Thị B</FullName>
+    <Phone>0902223344</Phone>
+    <Email>thib@example.com</Email>
+    <Address>Quận 3, TP.HCM</Address>
+    <CitizenID>9876543210</CitizenID>
+  </Customer>
+  <Customer>
+    <CustomerID>3</CustomerID>
+    <FullName>Lê Hoàng C</FullName>
+    <Phone>0903334455</Phone>
+    <Email>hoangc@example.com</Email>
+    <Address>Quận 10, TP.HCM</Address>
+    <CitizenID>1234567890</CitizenID>
+  </Customer>
+  <Customer>
+    <CustomerID>4</CustomerID>
+    <FullName>Phạm Đăng Duẩn</FullName>
+    <Phone>0777862705</Phone>
+    <Email>dangduan@gmail.com</Email>
+    <Address>Quảng Ngãi</Address>
+    <CitizenID>1234567890</CitizenID>
+  </Customer>
+  <Customer>
+    <CustomerID>5</CustomerID>
+    <FullName>Đoàn Xuân Song</FullName>
+    <Phone>0777867703</Phone>
+    <Email>Devdoan@gmail.com</Email>
+    <Address>Quảng Nam</Address>
+    <CitizenID>0123987456</CitizenID>
+  </Customer>
+  <Customer>
+    <CustomerID>6</CustomerID>
+    <FullName>Nguyễn Công Minh</FullName>
+    <Phone>0123456879</Phone>
+    <Email>Minhzalo@gmail.com</Email>
+    <Address>Quảng Nam</Address>
+    <CitizenID>0235689741</CitizenID>
+  </Customer>
+</Customers>
