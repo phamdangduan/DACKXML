@@ -42,6 +42,16 @@
     <CarID>7</CarID>
     <RentDate>2025-12-16T15:05:30.9874336+07:00</RentDate>
     <ReturnDate>2025-12-17T15:05:30.9874336+07:00</ReturnDate>
+    <ActualReturnDate>2025-12-16T15:25:44.2596768+07:00</ActualReturnDate>
     <TotalPrice>1000000</TotalPrice>
+  </RentalContract>
+  <RentalContract>
+    <ContractID>7</ContractID>
+    <CustomerID>5</CustomerID>
+    <CarID>8</CarID>
+    <RentDate>2025-12-16T15:31:49.235679+07:00</RentDate>
+    <ReturnDate>2025-12-17T15:31:49.235679+07:00</ReturnDate>
+    <ActualReturnDate>2025-12-16T15:33:29.216763+07:00</ActualReturnDate>
+    <TotalPrice>1500000</TotalPrice>
   </RentalContract>
 </RentalContracts>

@@ -223,7 +223,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnAdd.ForeColor = System.Drawing.Color.White;
-            this.btnAdd.Location = new System.Drawing.Point(25, 304);
+            this.btnAdd.Location = new System.Drawing.Point(25, 280);
             this.btnAdd.Name = "btnAdd";
             this.btnAdd.Size = new System.Drawing.Size(85, 40);
             this.btnAdd.TabIndex = 9;
@@ -239,7 +239,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnUpdate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnUpdate.ForeColor = System.Drawing.Color.White;
-            this.btnUpdate.Location = new System.Drawing.Point(120, 304);
+            this.btnUpdate.Location = new System.Drawing.Point(120, 280);
             this.btnUpdate.Name = "btnUpdate";
             this.btnUpdate.Size = new System.Drawing.Size(85, 40);
             this.btnUpdate.TabIndex = 10;
@@ -255,7 +255,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDelete.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnDelete.ForeColor = System.Drawing.Color.White;
-            this.btnDelete.Location = new System.Drawing.Point(215, 304);
+            this.btnDelete.Location = new System.Drawing.Point(215, 280);
             this.btnDelete.Name = "btnDelete";
             this.btnDelete.Size = new System.Drawing.Size(85, 40);
             this.btnDelete.TabIndex = 11;
@@ -271,7 +271,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.btnReturnCar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnReturnCar.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnReturnCar.ForeColor = System.Drawing.Color.White;
-            this.btnReturnCar.Location = new System.Drawing.Point(25, 354);
+            this.btnReturnCar.Location = new System.Drawing.Point(25, 330);
             this.btnReturnCar.Name = "btnReturnCar";
             this.btnReturnCar.Size = new System.Drawing.Size(275, 40);
             this.btnReturnCar.TabIndex = 12;
@@ -286,7 +286,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClear.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.btnClear.ForeColor = System.Drawing.Color.White;
-            this.btnClear.Location = new System.Drawing.Point(310, 304);
+            this.btnClear.Location = new System.Drawing.Point(310, 280);
             this.btnClear.Name = "btnClear";
             this.btnClear.Size = new System.Drawing.Size(85, 40);
             this.btnClear.TabIndex = 13;
