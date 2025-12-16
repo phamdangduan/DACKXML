@@ -202,12 +202,12 @@ namespace BaiTapCuoiKiXml.Forms
             // 
             this.txtNote.Dock = System.Windows.Forms.DockStyle.Fill;
             this.txtNote.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.txtNote.Location = new System.Drawing.Point(207, 270);
+            this.txtNote.Location = new System.Drawing.Point(207, 230);
             this.txtNote.Margin = new System.Windows.Forms.Padding(5);
             this.txtNote.Multiline = true;
             this.txtNote.Name = "txtNote";
             this.txtNote.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtNote.Size = new System.Drawing.Size(295, 90);
+            this.txtNote.Size = new System.Drawing.Size(295, 80);
             this.txtNote.TabIndex = 6;
             // 
             // btnAdd
@@ -321,10 +321,10 @@ namespace BaiTapCuoiKiXml.Forms
             this.label6.AutoSize = true;
             this.label6.Dock = System.Windows.Forms.DockStyle.Fill;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.label6.Location = new System.Drawing.Point(5, 265);
+            this.label6.Location = new System.Drawing.Point(5, 225);
             this.label6.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(192, 100);
+            this.label6.Size = new System.Drawing.Size(192, 90);
             this.label6.TabIndex = 16;
             this.label6.Text = "Ghi chú:";
             // 
@@ -454,7 +454,7 @@ namespace BaiTapCuoiKiXml.Forms
             this.panelSummary.Controls.Add(this.lblTotalPaid);
             this.panelSummary.Controls.Add(this.lblContractTotal);
             this.panelSummary.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelSummary.Location = new System.Drawing.Point(20, 386);
+            this.panelSummary.Location = new System.Drawing.Point(20, 408);
             this.panelSummary.Margin = new System.Windows.Forms.Padding(0, 22, 0, 0);
             this.panelSummary.Name = "panelSummary";
             this.panelSummary.Padding = new System.Windows.Forms.Padding(17, 15, 17, 15);
@@ -483,13 +483,13 @@ namespace BaiTapCuoiKiXml.Forms
             this.layoutFields.Margin = new System.Windows.Forms.Padding(5);
             this.layoutFields.Name = "layoutFields";
             this.layoutFields.RowCount = 6;
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 53F));
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 53F));
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 53F));
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 53F));
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 53F));
-            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 100F));
-            this.layoutFields.Size = new System.Drawing.Size(507, 343);
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.layoutFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 90F));
+            this.layoutFields.Size = new System.Drawing.Size(507, 315);
             this.layoutFields.TabIndex = 23;
             // 
             // panelHeader

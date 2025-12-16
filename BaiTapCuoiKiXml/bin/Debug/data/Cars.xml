@@ -36,4 +36,13 @@
     <PricePerDay>1000000</PricePerDay>
     <Status>Có sẵn</Status>
   </Car>
+  <Car>
+    <CarID>8</CarID>
+    <LicensePlate>51H-88992</LicensePlate>
+    <CarName>Fortuner 2.4</CarName>
+    <Brand>Toyota</Brand>
+    <Type>SUV</Type>
+    <PricePerDay>1500000</PricePerDay>
+    <Status>Có sẵn</Status>
+  </Car>
 </Cars>
